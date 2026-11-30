@@ -1,0 +1,6 @@
+{
+  "name": "Crestview Campus Events",
+  "description": "College Event Registration System for discovering campus events, registering students, and managing event registrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
